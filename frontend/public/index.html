@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ToDo List Rosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>ToDo List</h1>
+
+    <!-- Formulário criar tarefa -->
+    <section id="form-section">
+      <input type="text" id="titulo" placeholder="Título" />
+      <input type="text" id="descricao" placeholder="Descrição" />
+      <input type="datetime-local" id="encerramento" />
+      <button id="btn-criar">Criar Tarefa</button>
+    </section>
+
+    <!-- Feedback -->
+    <div id="feedback"></div>
+
+    <!-- Tarefas Pendentes -->
+    <section>
+      <h2>Tarefas Pendentes</h2>
+      <ul id="tarefas-pendentes"></ul>
+    </section>
+
+    <!-- Todas as tarefas + busca -->
+    <section>
+      <h2>Todas as Tarefas</h2>
+      <div class="buscar">
+        <input type="number" id="busca-id" placeholder="Buscar por ID" />
+        <button id="btn-buscar">Buscar</button>
+      </div>
+      <ul id="tarefas-geral"></ul>
+      <ul id="busca-especifica"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
